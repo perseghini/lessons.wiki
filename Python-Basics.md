@@ -1,0 +1,24 @@
+# Python Basics
+
+## How to get the student Virtual Machine (VM) running:
+[With VirtualBox](https://gist.github.com/perseghini/5819f37b869599e19e202068ffd6d63e)
+
+## Get a Linux style terminal on Windows
+[Cmder](http://cmder.net/) is an all-in-one console emulators.
+
+## How to install an application through the terminal:
+* On Linux
+* On MacOs
+* On Windows
+
+## How to check the Python version and it's location:
+* On Linux
+* On MacOs
+* On Windows
+
+## How to handle virtual environments within Python:
+* On Linux
+* On MacOs
+* On Windows
+* Install and setup **virtualenvironment-wrapper** command line
+* **virtualenvironment-wrapper** commands
