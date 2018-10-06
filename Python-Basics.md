@@ -11,7 +11,7 @@
 * On MacOS
 * On Windows
 
-## How to setup GIT
+## How to setup the Terminal and GIT
 * On Linux
 * On MacOS
 * On Windows
