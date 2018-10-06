@@ -11,6 +11,11 @@
 * On MacOS
 * On Windows
 
+## How to setup GIT
+* On Linux
+* On MacOS
+* On Windows
+
 ## How to check the Python version and it's location:
 * On Linux
 * On MacOS
