@@ -8,17 +8,17 @@
 
 ## How to install an application through the terminal:
 * On Linux
-* On MacOs
+* On MacOS
 * On Windows
 
 ## How to check the Python version and it's location:
 * On Linux
-* On MacOs
+* On MacOS
 * On Windows
 
 ## How to handle virtual environments within Python:
 * On Linux
-* On MacOs
+* On MacOS
 * On Windows
 * Install and setup **virtualenvironment-wrapper** command line
 * **virtualenvironment-wrapper** commands
