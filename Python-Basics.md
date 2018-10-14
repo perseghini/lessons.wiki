@@ -12,7 +12,7 @@
 * On Windows
 
 ## How to setup the Terminal and GIT
-* On Linux
+* [On Linux](https://gist.github.com/perseghini/de091acefbb4d6dca23dcc628e678f75)
 * On MacOS
 * On Windows
 
