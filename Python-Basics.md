@@ -22,8 +22,6 @@
 * On Windows
 
 ## How to handle virtual environments within Python:
-* On Linux
+* [On Linux](https://gist.github.com/perseghini/54b664af02be24dc78a9f6aff64f6c32)
 * On MacOS
 * On Windows
-* Install and setup **virtualenvironment-wrapper** command line
-* **virtualenvironment-wrapper** commands
