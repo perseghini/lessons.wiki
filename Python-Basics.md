@@ -7,7 +7,7 @@
 [Cmder](http://cmder.net/) is an all-in-one console emulators.
 
 ## How to install an application through the terminal:
-* On Linux
+* [On Linux](https://gist.github.com/perseghini/ac9d28f6f0e124b41c43a505107b05f4)
 * On MacOS
 * On Windows
 
