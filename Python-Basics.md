@@ -17,7 +17,7 @@
 * On Windows
 
 ## How to check the Python version and it's location:
-* On Linux
+* [On Linux](https://gist.github.com/perseghini/bf85360bc75eebe70be953707c32fc43)
 * On MacOS
 * On Windows
 
